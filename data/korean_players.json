@@ -9,18 +9,7 @@
     "teamAbbr": "SF",
     "teamKrName": "샌프란시스코",
     "stats": {
-      "hitting": {
-        "games": 143,
-        "atBats": 539,
-        "hits": 149,
-        "homeRuns": 10,
-        "rbi": 57,
-        "stolenBases": 12,
-        "avg": ".276",
-        "obp": ".320",
-        "slg": ".404",
-        "ops": ".724"
-      },
+      "hitting": null,
       "pitching": null
     }
   },
@@ -34,18 +23,7 @@
     "teamAbbr": "LAD",
     "teamKrName": "LA 다저스",
     "stats": {
-      "hitting": {
-        "games": 43,
-        "atBats": 116,
-        "hits": 30,
-        "homeRuns": 1,
-        "rbi": 11,
-        "stolenBases": 5,
-        "avg": ".259",
-        "obp": ".323",
-        "slg": ".328",
-        "ops": ".651"
-      },
+      "hitting": null,
       "pitching": null
     }
   },
@@ -59,18 +37,7 @@
     "teamAbbr": "ATL",
     "teamKrName": "애틀랜타",
     "stats": {
-      "hitting": {
-        "games": 51,
-        "atBats": 129,
-        "hits": 15,
-        "homeRuns": 0,
-        "rbi": 9,
-        "stolenBases": 2,
-        "avg": ".116",
-        "obp": ".219",
-        "slg": ".140",
-        "ops": ".359"
-      },
+      "hitting": null,
       "pitching": null
     }
   },
@@ -84,18 +51,7 @@
     "teamAbbr": "SD",
     "teamKrName": "샌디에이고",
     "stats": {
-      "hitting": {
-        "games": 78,
-        "atBats": 131,
-        "hits": 25,
-        "homeRuns": 1,
-        "rbi": 17,
-        "stolenBases": 13,
-        "avg": ".191",
-        "obp": ".291",
-        "slg": ".244",
-        "ops": ".535"
-      },
+      "hitting": null,
       "pitching": null
     }
   }
